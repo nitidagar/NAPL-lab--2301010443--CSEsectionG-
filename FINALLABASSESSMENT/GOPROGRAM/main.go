@@ -17,8 +17,8 @@ func (b *Book) ApplyDiscount(percent float64) {
 }
 
 func main() {
-	book1 := Book{"Java Programming", 600, 4}
-	book2 := Book{"C++ Basics", 350, 5}
+	book1 := Book{"Land of Dreams", 500, 3}
+	book2 := Book{"Mathematics", 350, 2}
 
 	fmt.Println("Book 1 Total Value:", book1.TotalValue())
 	fmt.Println("Book 2 Total Value:", book2.TotalValue())
