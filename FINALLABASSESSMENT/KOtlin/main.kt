@@ -4,7 +4,7 @@ fun main() {
     val students = listOf(
         Student("Niti", 87.5),
         Student("Kabir", 88.0),
-        Student("Kvya", 77.0),
+        Student("Kavya", 77.0),
         Student("Ayush", 67.0)
     )
 
