@@ -1,0 +1,3 @@
+module FINALLABASSESSMENT
+
+go 1.23
